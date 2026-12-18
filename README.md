@@ -1,132 +1,76 @@
-# 🌦️ Weather App
+# Breeze — Weather App
 
-A modern and responsive weather application that provides real-time weather information for any city using a weather API.
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-![HTML](https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-3-blue?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript)
+A responsive weather dashboard built with **HTML5**, **CSS3**, and **Vanilla ES6 Modules**, powered by the [OpenWeatherMap API](https://openweathermap.org/api) with dynamic particle canvas animations.
 
 ---
 
-## 📖 Overview
+## Features
 
-This Weather App allows users to search for any city and instantly view current weather conditions.
-
-It is built using **HTML**, **CSS**, and **Vanilla JavaScript**, while fetching live weather data from a weather API.
-
----
-
-## ✨ Features
-
-- 🔍 Search weather by city name
-- 🌡️ Displays current temperature
-- ☁️ Weather condition and description
-- 💧 Humidity information
-- 🌬️ Wind speed
-- 🎨 Responsive and clean UI
-- ⚡ Smooth animations
+- City weather search with debounced geolocation support
+- Dynamic weather themes and HTML5 Canvas particle animations (`clear`, `clouds`, `rain`, `drizzle`, `thunderstorm`, `snow`, `mist`)
+- Instant `°C` / `°F` unit toggle
+- Browser-local API key and last-searched city persistence (`localStorage`)
+- Skeleton loading states and user-friendly error handling
 
 ---
 
-## 🛠️ Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript (ES6)
-- Weather API
-
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```
-WeatherApp/
-│
+.
+├── css/
+│   ├── animations.css
+│   ├── index.css
+│   ├── layout.css
+│   └── weather.css
+├── js/
+│   ├── animations.js
+│   ├── api.js
+│   ├── app.js
+│   └── ui.js
+├── tests/
+│   └── app.test.mjs          # Node built-in test suite
 ├── index.html
-├── index.css
-├── layout.css
-├── weather.css
-├── animations.css
-│
-├── app.js
-├── api.js
-├── ui.js
-├── animations.js
-│
-└── README.md
+└── LICENSE
 ```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-### 1. Clone the repository
+Because the app uses ES modules (`<script type="module">`), serve it over HTTP rather than opening `index.html` via `file://`:
 
 ```bash
-git clone https://github.com/your-username/WeatherApp.git
+git clone https://github.com/16jayendrasingh-star/Waetherapp2.git
+cd Waetherapp2
+python3 -m http.server 8000
 ```
 
-### 2. Navigate into the project
+Then open `http://localhost:8000` in your browser and enter your free [OpenWeatherMap API key](https://openweathermap.org/api) in the welcome modal. Your key is stored only in your browser's `localStorage`.
+
+---
+
+## Preview
+
+<img width="1500" height="709" alt="Weather dashboard clear theme" src="https://github.com/user-attachments/assets/1be0d02c-3aee-4f20-bb9a-4839413a1a21" />
+<img width="1517" height="723" alt="Weather dashboard weather view" src="https://github.com/user-attachments/assets/0510ef11-da36-4543-aa53-fe5a9f4e35d7" />
+
+---
+
+## Testing
 
 ```bash
-cd WeatherApp
+node --test tests/app.test.mjs
 ```
 
-### 3. Open the project
+## Roadmap
 
-Simply open **index.html** in your browser.
+- 5-Day / 3-hour weather forecast view
+- Saved favorite cities list
+- Offline caching via Service Worker
 
----
+## License
 
-## 🔑 API Setup
-
-1. Get a free API key from your preferred weather provider.
-2. Open `api.js`
-3. Replace the placeholder API key with your own.
-
-```javascript
-const API_KEY = "YOUR_API_KEY";
-```
-
----
-
-## 📸 Preview
-<img width="1500" height="709" alt="image" src="https://github.com/user-attachments/assets/1be0d02c-3aee-4f20-bb9a-4839413a1a21" />
-<img width="1517" height="723" alt="image" src="https://github.com/user-attachments/assets/0510ef11-da36-4543-aa53-fe5a9f4e35d7" />
-
-
-## 🎯 Future Improvements
-
-- 📍 Current location weather
-- 🌅 Sunrise & Sunset timings
-- 📅 5-Day Weather Forecast
-- 🌙 Dark Mode
-- 🌡️ Toggle °C / °F
-- ❤️ Save Favorite Cities
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-If you'd like to improve the project:
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Author
-
-**Jayendra Singh**
-
-If you liked this project, consider giving it a ⭐ on GitHub!
+Licensed under the [MIT License](LICENSE).
