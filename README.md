@@ -65,8 +65,8 @@ python3 -m http.server 8000
 Because the app uses native ES modules (`<script type="module">`), serve it over HTTP rather than opening `index.html` directly via `file://`:
 
 ```bash
-git clone https://github.com/16jayendrasingh-star/Waetherapp2.git
-cd Waetherapp2
+git clone https://github.com/16jayendrasingh-star/breeze-weather-app.git
+cd breeze-weather-app
 python3 -m http.server 8000
 ```
 
