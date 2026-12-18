@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Breeze — Weather Dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#1c2541"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="238" rx="14" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="56" y="44" width="64" height="4" rx="2" fill="url(#sky)"/>
+  <text x="56" y="96" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8">Breeze Weather</text>
+  <text x="56" y="132" fill="#cbd5e1" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Modular ES6 Weather Dashboard  ·  Canvas Particle Animations</text>
+
+  <rect x="56" y="158" width="320" height="30" rx="7" fill="#16213e" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="72" y="177" fill="#7dd3fc" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">HTML5 · CSS3 · VANILLA ES6 · OPENWEATHERMAP</text>
+
+  <!-- Minimalist sun & cloud weather motif -->
+  <g transform="translate(930, 50)">
+    <circle cx="95" cy="48" r="34" fill="#fbbf24" fill-opacity="0.9"/>
+    <circle cx="95" cy="48" r="46" fill="#fbbf24" fill-opacity="0.14"/>
+    <path d="M 42 108 H 146 A 26 26 0 0 0 144 56 A 36 36 0 0 0 74 50 A 28 28 0 0 0 42 108 Z" fill="#e2e8f0" fill-opacity="0.92"/>
+    <line x1="60" y1="126" x2="52" y2="144" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    <line x1="94" y1="126" x2="86" y2="144" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    <line x1="128" y1="126" x2="120" y2="144" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

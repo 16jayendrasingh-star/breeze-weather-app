@@ -1,8 +1,15 @@
-# Breeze — Weather App
+<p align="center">
+  <img src="assets/banner.svg" alt="Breeze Weather — Modular ES6 Dashboard" width="100%">
+</p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-A responsive weather dashboard built with **HTML5**, **CSS3**, and **Vanilla ES6 Modules**, powered by the [OpenWeatherMap API](https://openweathermap.org/api) with dynamic particle canvas animations.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-ES6_Modules-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License">
+  </a>
+</p>
 
 ---
 
@@ -16,10 +23,27 @@ A responsive weather dashboard built with **HTML5**, **CSS3**, and **Vanilla ES6
 
 ---
 
+## Preview
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/1be0d02c-3aee-4f20-bb9a-4839413a1a21" alt="Weather dashboard clear theme" width="100%">
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/0510ef11-da36-4543-aa53-fe5a9f4e35d7" alt="Weather dashboard weather view" width="100%">
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Project Structure
 
 ```
 .
+├── assets/
+│   └── banner.svg            # Repository header graphic
 ├── css/
 │   ├── animations.css
 │   ├── index.css
@@ -49,13 +73,6 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000` in your browser and enter your free [OpenWeatherMap API key](https://openweathermap.org/api) in the welcome modal. Your key is stored only in your browser's `localStorage`.
-
----
-
-## Preview
-
-<img width="1500" height="709" alt="Weather dashboard clear theme" src="https://github.com/user-attachments/assets/1be0d02c-3aee-4f20-bb9a-4839413a1a21" />
-<img width="1517" height="723" alt="Weather dashboard weather view" src="https://github.com/user-attachments/assets/0510ef11-da36-4543-aa53-fe5a9f4e35d7" />
 
 ---
 
